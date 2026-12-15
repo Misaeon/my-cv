@@ -4,7 +4,7 @@ title: WEF4BUILD
 description: Participant - Research associate
 img: assets/img/projects/wef4build.png
 importance: 2
-category: Current
+category: Past
 related_publications: true
 ---
 
